@@ -4,3 +4,5 @@
 OreManager allows you to customize your ore, its drop, what it does when broken, and much more. This plugin is a free version of ModelBlocks, which is under development.
 
 ## Plugin features
+* Full customization of ore drops;
+* conditions in different game modes;
